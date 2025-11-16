@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración meta para compatibilidad y responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Ejercicio 2: Comparar Números</title>
+    <!-- Enlace a hoja de estilos externa (ruta relativa) -->
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <!-- Título del ejercicio -->
+    <h2>Ejercicio 2: Comparar dos números</h2>
+
+    <!-- Formulario para ingresar dos números (sin <form> explícito, manejado por JS) -->
+    <input type="number" id="numero1" placeholder="Introduce el primer número" style="font-size: 1.5em; padding: 10px; width: 100%;">
+    <input type="number" id="numero2" placeholder="Introduce el segundo número" style="font-size: 1.5em; padding: 10px; width: 100%;">
+    
+    <!-- Botón que activa la función de comparación -->
+    <button onclick="compararNumeros()">Comparar</button>
+
+    <!-- Contenedor para mostrar el resultado de la comparación -->
+    <div id="compararResultado" class="result"></div>
+
+    <!-- Botón para regresar al menú principal -->
+    <button class="volver" onclick="goBack()">Regresar</button>
+
+    <!-- Enlace al script que contiene las funciones necesarias -->
+    <script src="../js/script.js"></script>
+</body>
+</html>

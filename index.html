@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración meta para compatibilidad y responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Laboratorio. Tecnologías JavaScript y AJAX</title>
+    <!-- Enlace a hoja de estilos externa -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Contenedor principal que agrupa todo el contenido de la página -->
+    <div class="container" id="mainContent">
+        <!-- Encabezado con título y descripción del laboratorio -->
+        <header>
+            <h1>Laboratorio. Tecnologías JavaScript y AJAX</h1>
+            <p>Explora y practica con los siguientes ejercicios</p>
+        </header>
+
+        <!-- Menú de navegación para seleccionar ejercicios -->
+        <nav>
+            <ul>
+                <li><a href="#" onclick="loadExercise('ejercicio1')">Ejercicio 1: Palíndromo</a></li>
+                <li><a href="#" onclick="loadExercise('ejercicio2')">Ejercicio 2: Comparar Números</a></li>
+                <li><a href="#" onclick="loadExercise('ejercicio3')">Ejercicio 3: Vocales</a></li>
+                <li><a href="#" onclick="loadExercise('ejercicio4')">Ejercicio 4: Contar Vocales</a></li>
+                <li><a href="#" onclick="loadExercise('ejercicioAJAX')">Ejercicio AJAX</a></li>
+            </ul>
+        </nav>
+
+        <!-- Contenedor dinámico donde se cargará el contenido de los ejercicios seleccionados -->
+        <div id="exerciseContent"></div>
+
+        <!-- Pie de página con información de derechos -->
+        <footer>
+            <p>&copy; 2025 Laboratorio de JavaScript</p>
+        </footer>
+    </div>
+
+    <!-- Enlace al script principal que maneja la lógica dinámica -->
+    <script src="js/script.js"></script>
+</body>
+</html>
